@@ -1,0 +1,80 @@
+{
+ "packId": "market_rates",
+ "schemaVersion": 1,
+ "version": "2026-09-16_2026-10",
+ "publishedAt": "2026-12-03",
+ "requiresReview": false,
+ "sources": [
+  {
+   "name": "EZB Data Portal (Leitzinsen)",
+   "url": "https://data.ecb.europa.eu/data/datasets/FM"
+  },
+  {
+   "name": "EZB/Bundesbank MFI-Zinsstatistik",
+   "url": "https://data.ecb.europa.eu/data/datasets/MIR"
+  },
+  {
+   "name": "Interhyp Zins-Charts",
+   "url": "https://www.interhyp.de/ratgeber/was-muss-ich-wissen/zinsen/zins-charts/"
+  }
+ ],
+ "sha256": "351140cf81facca0380f6cf6b38e92a9395e9b3549f15cdf561a167ad78cfe22",
+ "data": {
+  "mortgage10y": {
+   "value": 0.043,
+   "source": {
+    "name": "Interhyp Zins-Charts",
+    "url": "https://www.interhyp.de/ratgeber/was-muss-ich-wissen/zinsen/zins-charts/",
+    "retrievedAt": "2026-11-12"
+   },
+   "validFrom": "2026-11-12",
+   "confidence": 0.8,
+   "note": "Bestkondition 10 J. Sollzinsbindung; Spanne 4,0 % (< 70 % LTV) bis 4,35–4,6 % (> 90 %)"
+  },
+  "mortgage10yAvg": {
+   "value": 0.0443,
+   "source": {
+    "name": "Stiftung Warentest – Bauzinsen aktuell",
+    "url": "https://www.test.de/Bauzinsen-aktuell-5294522-5535292/",
+    "retrievedAt": "2026-10-15"
+   },
+   "validFrom": "2026-10-15",
+   "confidence": 0.8,
+   "note": "80-%-Finanzierung, 10 J., Durchschnitt effektiv"
+  },
+  "ecbDepositRate": {
+   "value": 0.025,
+   "source": {
+    "name": "EZB Data Portal – Einlagefazilität (FM.D.U2.EUR.4F.KR.DFR.LEV)",
+    "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.D.U2.EUR.4F.KR.DFR.LEV",
+    "retrievedAt": "2026-09-16"
+   },
+   "validFrom": "2026-09-16",
+   "confidence": 1,
+   "note": "amtlich; gilt seit 2026-09-16"
+  },
+  "defaultRateAt90": 0.044,
+  "mortgageAvg5to10": {
+   "value": 0.0403,
+   "source": {
+    "name": "EZB/Bundesbank MFI-Zinsstatistik – Wohnungsbau DE, 5–10 J.",
+    "url": "https://data.ecb.europa.eu/data/datasets/MIR/MIR.M.DE.B.A2C.O.R.A.2250.EUR.N",
+    "retrievedAt": "2026-10-31"
+   },
+   "validFrom": "2026-10-31",
+   "confidence": 1,
+   "note": "Durchschnitt Neugeschäft 2026-10, anfängliche Zinsbindung über 5 bis 10 Jahre"
+  },
+  "mortgageAvgOver10": {
+   "value": 0.043,
+   "source": {
+    "name": "EZB/Bundesbank MFI-Zinsstatistik – Wohnungsbau DE, > 10 J.",
+    "url": "https://data.ecb.europa.eu/data/datasets/MIR/MIR.M.DE.B.A2C.P.R.A.2250.EUR.N",
+    "retrievedAt": "2026-10-31"
+   },
+   "validFrom": "2026-10-31",
+   "confidence": 1,
+   "note": "Durchschnitt Neugeschäft 2026-10, Zinsbindung über 10 Jahre"
+  }
+ }
+}

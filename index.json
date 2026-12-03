@@ -1,0 +1,12 @@
+{
+ "generatedAt": "2026-12-03T11:56:58.288Z",
+ "packs": [
+  {
+   "packId": "market_rates",
+   "version": "2026-09-16_2026-10",
+   "sha256": "351140cf81facca0380f6cf6b38e92a9395e9b3549f15cdf561a167ad78cfe22",
+   "path": "packs/market_rates.json",
+   "publishedAt": "2026-12-03"
+  }
+ ]
+}
