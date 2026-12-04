@@ -1,8 +1,8 @@
 {
  "packId": "law_watch",
  "schemaVersion": 1,
- "version": "2026-12-03-35676b",
- "publishedAt": "2026-12-03",
+ "version": "2026-12-04-d53f75",
+ "publishedAt": "2026-12-04",
  "requiresReview": true,
  "sources": [
   {
@@ -18,7 +18,7 @@
    "url": "https://www.bundesfinanzministerium.de/SiteGlobals/Functions/RSSFeed/DE/Steuern/RSSSteuern.xml"
   }
  ],
- "sha256": "35676b816368ada18d1e535907898c4122f48cc95d0d016cdd9be2c635e26bf1",
+ "sha256": "d53f75935910c11cbae5fcda9d574a3dbc62c464079b1c9d405a284be87d60bb",
  "data": {
   "laws": [
    {
@@ -759,6 +759,12 @@
     "ref": "BGBl. 2026 I Nr. 226 vom 28.07.2026"
    }
   ],
-  "bmf": []
+  "bmf": [
+   {
+    "title": "Gesetz zur Weiterentwicklung der Grunderwerbsteuer",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Gesetzestexte/Gesetze_Gesetzesvorhaben/Abteilungen/Abteilung_IV/21_Legislaturperiode/2026-11-23-G-Weiterentwicklung-GrESt/0-Gesetz.html",
+    "date": "2026-11-22"
+   }
+  ]
  }
 }
