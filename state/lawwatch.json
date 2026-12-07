@@ -1,7 +1,86 @@
 {
- "http": {},
+ "http": {
+  "bgb": {
+   "etag": "\"728a0-661acdbedfe8e\"",
+   "lastModified": "Wed, 02 Dec 2026 20:55:12 GMT"
+  },
+  "woeigg": {
+   "etag": "\"3efc-65128143e868f\"",
+   "lastModified": "Wed, 06 May 2026 15:47:20 GMT"
+  },
+  "betrkv": {
+   "etag": "\"f1a-651283a897f19\"",
+   "lastModified": "Wed, 06 May 2026 15:58:02 GMT"
+  },
+  "heizkostenv": {
+   "etag": "\"320b-6512814f67d71\"",
+   "lastModified": "Wed, 06 May 2026 15:47:32 GMT"
+  },
+  "co2kostaufg": {
+   "etag": "\"2632-660a758e701d0\"",
+   "lastModified": "Thu, 19 Nov 2026 20:55:27 GMT"
+  },
+  "geg": {
+   "etag": "\"12cd8-65c90835198df\"",
+   "lastModified": "Mon, 28 Sep 2026 20:00:08 GMT"
+  },
+  "messev": {
+   "etag": "\"24a92-644d6139201f4\"",
+   "lastModified": "Sun, 30 Nov 2025 20:55:02 GMT"
+  },
+  "estg": {
+   "etag": "\"4980c-660f7e10be952\"",
+   "lastModified": "Mon, 23 Nov 2026 21:00:09 GMT"
+  },
+  "estdv_1955": {
+   "etag": "\"6be4-6512818c9077c\"",
+   "lastModified": "Wed, 06 May 2026 15:48:36 GMT"
+  },
+  "grestg_1983": {
+   "etag": "\"40bd-65cb8ae6ac95a\"",
+   "lastModified": "Wed, 30 Sep 2026 19:55:30 GMT"
+  },
+  "grstg_1973": {
+   "etag": "\"390d-65fde2dea802b\"",
+   "lastModified": "Mon, 09 Nov 2026 20:55:17 GMT"
+  },
+  "ustg_1980": {
+   "etag": "\"186fa-660f7e162a4ee\"",
+   "lastModified": "Mon, 23 Nov 2026 21:00:14 GMT"
+  },
+  "ao_1977": {
+   "etag": "\"33275-660f7e0e371b8\"",
+   "lastModified": "Mon, 23 Nov 2026 21:00:06 GMT"
+  },
+  "bbaug": {
+   "etag": "\"2335d-65cb8ad2beea2\"",
+   "lastModified": "Wed, 30 Sep 2026 19:55:09 GMT"
+  },
+  "zvg": {
+   "etag": "\"980c-65d599b93a893\"",
+   "lastModified": "Thu, 08 Oct 2026 19:55:03 GMT"
+  },
+  "bvo_2": {
+   "etag": "\"73c0-651281d999a58\"",
+   "lastModified": "Wed, 06 May 2026 15:49:57 GMT"
+  },
+  "woflv": {
+   "etag": "\"2290-4d99b502b0ec0\"",
+   "lastModified": "Fri, 05 Apr 2013 11:23:15 GMT"
+  },
+  "wistrg_1954": {
+   "etag": "\"14e3-65e733d4d1872\"",
+   "lastModified": "Thu, 22 Oct 2026 19:55:02 GMT"
+  },
+  "vvg_2008": {
+   "etag": "\"132da-660a759090121\"",
+   "lastModified": "Thu, 19 Nov 2026 20:55:29 GMT"
+  }
+ },
  "seen": {
   "gazette": [
+   "https://www.recht.bund.de/eli/bund/bgbl-1/2026/367",
+   "https://www.recht.bund.de/eli/bund/bgbl-1/2026/366",
    "https://www.recht.bund.de/eli/bund/bgbl-2/2026/289",
    "https://www.recht.bund.de/eli/bund/bgbl-2/2026/288",
    "https://www.recht.bund.de/eli/bund/bgbl-2/2026/287",

@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-06T22:46:15.829Z",
+ "generatedAt": "2026-12-07T10:32:33.170Z",
  "packs": [
   {
    "packId": "law_watch",
-   "version": "2026-12-04-d53f75",
-   "sha256": "d53f75935910c11cbae5fcda9d574a3dbc62c464079b1c9d405a284be87d60bb",
+   "version": "2026-12-07-1aba5e",
+   "sha256": "1aba5e0a4e1fb3b259cf892958c65c9a19c2985120515262af0be251eac88d2c",
    "path": "packs/law_watch.json",
-   "publishedAt": "2026-12-04"
+   "publishedAt": "2026-12-07"
   },
   {
    "packId": "market_rates",
