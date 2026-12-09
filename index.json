@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-09T17:03:32.853Z",
+ "generatedAt": "2026-12-09T19:01:15.423Z",
  "packs": [
   {
    "packId": "law_watch",
-   "version": "2026-12-09-1aba5e",
-   "sha256": "1aba5e0a4e1fb3b259cf892958c65c9a19c2985120515262af0be251eac88d2c",
+   "version": "2026-12-09-281c63",
+   "sha256": "281c633e016f8f63ed415d2df91ca891a007081f27aa81a810ee30b517eaed88",
    "path": "packs/law_watch.json",
    "publishedAt": "2026-12-09"
   },
