@@ -1,7 +1,7 @@
 {
  "packId": "law_watch",
  "schemaVersion": 1,
- "version": "2026-12-12-91ada7",
+ "version": "2026-12-12-bae811",
  "publishedAt": "2026-12-12",
  "requiresReview": true,
  "sources": [
@@ -18,7 +18,7 @@
    "url": "https://www.bundesfinanzministerium.de/SiteGlobals/Functions/RSSFeed/DE/Steuern/RSSSteuern.xml"
   }
  ],
- "sha256": "91ada769b1e323809d115393256704bb3bc5884391333944df172511e1b9405b",
+ "sha256": "bae811eb55cf400f5e587f9d22a1e29a6ad28ebab52debefe695c1b2e07801c0",
  "data": {
   "laws": [
    {
@@ -154,7 +154,7 @@
     "url": "https://www.gesetze-im-internet.de/woeigg/",
     "topic": "WEG",
     "scopeLabel": "gesamt",
-    "stand": "zuletzt geändert durch Art. 1 G v. 10.10.2024 I Nr. 306",
+    "stand": "Fassung vom 10.10.2024 (Rechtsinformationsportal des Bundes)",
     "hinweise": [],
     "norms": {
      "§ 1": "1fa7ab3927da3452",
@@ -177,7 +177,7 @@
      "§ 16": "10707f13f0674c91",
      "§ 17": "41f09bc4e459fc7a",
      "§ 18": "d1489496aec876eb",
-     "§ 19": "ab7350233b1a44d1",
+     "§ 19": "bcd1ce85814f582b",
      "§ 20": "95ed5b9f10ec3655",
      "§ 21": "7cc68421f359375b",
      "§ 22": "361fd2c0d03d7a72",
@@ -205,13 +205,13 @@
      "§ 43": "fece1da1e61019f9",
      "§ 44": "c3603a8e85889abc",
      "§ 45": "6cc8187f21d1f5ff",
-     "§ 46": "43f9375fe172f0bc",
+     "§ 46": "f97bf3dbba50ee84",
      "§ 47": "7cfc82a6dbc20644",
      "§ 48": "f5eee59f36af2355",
      "§ 49": "1e37d87c550ee7d8"
     },
     "lastChange": null,
-    "source": "gii"
+    "source": "neuris"
    },
    {
     "id": "betrkv",
@@ -220,14 +220,14 @@
     "url": "https://www.gesetze-im-internet.de/betrkv/",
     "topic": "Betriebskosten/Energie",
     "scopeLabel": "gesamt",
-    "stand": "Zuletzt geändert durch Art. 4 G v. 16.10.2023 I Nr. 280",
+    "stand": "Fassung vom 16.10.2023 (Rechtsinformationsportal des Bundes)",
     "hinweise": [],
     "norms": {
      "§ 1": "945a14f0a90933f4",
      "§ 2": "e73933784984fb03"
     },
     "lastChange": null,
-    "source": "gii"
+    "source": "neuris"
    },
    {
     "id": "heizkostenv",
@@ -236,7 +236,7 @@
     "url": "https://www.gesetze-im-internet.de/heizkostenv/",
     "topic": "Betriebskosten/Energie",
     "scopeLabel": "gesamt",
-    "stand": "Zuletzt geändert durch Art. 3 G v. 16.10.2023 I Nr. 280",
+    "stand": "Fassung vom 16.10.2023 (Rechtsinformationsportal des Bundes)",
     "hinweise": [],
     "norms": {
      "§ 1": "a17ba7473eefc3d0",
@@ -256,11 +256,10 @@
      "§ 11": "f609888e8a86999c",
      "§ 12": "4a88b65b5440a720",
      "§ 13": "f658b6aaaf536a5d",
-     "§ 14": "39e320a0c6af8288",
-     "Anhang EV": "6728fe50e8834497"
+     "§ 14": "39e320a0c6af8288"
     },
     "lastChange": null,
-    "source": "gii"
+    "source": "neuris"
    },
    {
     "id": "co2kostaufg",
@@ -269,7 +268,7 @@
     "url": "https://www.gesetze-im-internet.de/co2kostaufg/",
     "topic": "Betriebskosten/Energie",
     "scopeLabel": "gesamt",
-    "stand": "Geändert durch Art. 5 G v. 23.7.2026 I Nr. 226",
+    "stand": "Fassung vom 23.07.2026 (Rechtsinformationsportal des Bundes)",
     "hinweise": [],
     "norms": {
      "§ 1": "02dddecaa62abafc",
@@ -283,16 +282,15 @@
      "§ 5c": "f71056a7254d519c",
      "§ 5d": "763f6d0bba4f2510",
      "§ 6": "24431297d0ccac34",
-     "§ 7": "4b075e129ad67a7a",
+     "§ 7": "df516b7958566125",
      "§ 8": "1e04c8f6cae2161e",
      "§ 9": "ed55f1662a76efb9",
      "§ 10": "700bac4ae0283641",
      "§ 11": "2f0862bd29179eb7",
-     "§ 12": "32a6f3073964387d",
-     "Anlage": "2e4a9007b6e995cb"
+     "§ 12": "32a6f3073964387d"
     },
     "lastChange": null,
-    "source": "gii"
+    "source": "neuris"
    },
    {
     "id": "geg",
@@ -447,13 +445,11 @@
     "url": "https://www.gesetze-im-internet.de/messev/",
     "topic": "Betriebskosten/Energie",
     "scopeLabel": "Anlage 7 (Eichfristen)",
-    "stand": "Zuletzt geändert durch Art. 13 V v. 11.12.2024 I Nr. 411",
+    "stand": "Fassung vom 11.12.2024 (Rechtsinformationsportal des Bundes)",
     "hinweise": [],
-    "norms": {
-     "Anlage 7": "34a6a5625895e394"
-    },
+    "norms": {},
     "lastChange": null,
-    "source": "gii"
+    "source": "neuris"
    },
    {
     "id": "estg",
@@ -488,7 +484,7 @@
     "url": "https://www.gesetze-im-internet.de/estdv_1955/",
     "topic": "Steuern",
     "scopeLabel": "§§ 82a–82i",
-    "stand": "zuletzt geändert durch Art. 2 V v. 19.12.2025 I Nr. 372",
+    "stand": "Fassung vom 19.12.2025 (Rechtsinformationsportal des Bundes)",
     "hinweise": [],
     "norms": {
      "§ 82a": "5a8a9e32fd21643d",
@@ -499,7 +495,7 @@
      "§ 82i": "be1e50b6f0b7a1bb"
     },
     "lastChange": null,
-    "source": "gii"
+    "source": "neuris"
    },
    {
     "id": "grestg_1983",
@@ -508,42 +504,40 @@
     "url": "https://www.gesetze-im-internet.de/grestg_1983/",
     "topic": "Steuern",
     "scopeLabel": "gesamt",
-    "stand": "zuletzt geändert durch Art. 9 G v. 29.6.2026 I Nr. 197",
-    "hinweise": [
-     "Mittelbare Änderung durch Art. 10 G v. 29.6.2026 I Nr. 197 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet"
-    ],
+    "stand": "Fassung vom 29.06.2026 (Rechtsinformationsportal des Bundes)",
+    "hinweise": [],
     "norms": {
-     "§ 1": "5c8d9dbd27782c64",
+     "§ 1": "04511fac56be050a",
      "§ 2": "b7691f941a234cb1",
-     "§ 3": "9b49ccf906ab6fcf",
-     "§ 4": "70803e9d809cb61d",
-     "§ 5": "2b2315af5f96f648",
-     "§ 6": "5533d7106d585bec",
-     "§ 6a": "e23326cac7b66434",
-     "§ 7": "63bcc9c24ea926d8",
-     "§ 8": "81fb7fdd24023bbf",
+     "§ 3": "f22adadfa6be79e8",
+     "§ 4": "e1c181ba0d4ffa54",
+     "§ 5": "e4e166300cd9b30d",
+     "§ 6": "205c259ac8d34dd0",
+     "§ 6a": "679fc5325a9351f1",
+     "§ 7": "164b7e083a3e1b04",
+     "§ 8": "a02f05c466410adf",
      "§ 9": "6261c2a3372a33ad",
      "§ 10": "cfc4dd86749d73f7",
      "§ 11": "9058a8e4f61b4540",
      "§ 12": "c46e4ec596a0828f",
-     "§ 13": "e47d0701c6f0a4f5",
+     "§ 13": "5022e486cdae1abc",
      "§ 14": "591967591769c231",
      "§ 15": "e2369bc4da9795d9",
-     "§ 16": "5b137d1e936ea8ff",
-     "§ 17": "689da23ba9c3f559",
-     "§ 18": "9e73a8199f61610a",
-     "§ 19": "d3fd6f4440e8420a",
-     "§ 20": "865d5691cb25dc63",
-     "§ 21": "e3ad7ce29d13c465",
+     "§ 16": "01e1321460be6bac",
+     "§ 17": "7619170d294be7fa",
+     "§ 18": "74dfbff992523009",
+     "§ 19": "98d1b307939d48d1",
+     "§ 20": "70d2dc376d3a52d0",
+     "§ 21": "3e778456a26259c8",
      "§ 22": "ace23dd219f46ef1",
      "§ 22a": "d07b40fbdfaa205f",
      "§ 23": "03ea468729681df7",
      "§ 24": "3824fb93a88e3ed6",
-     "(XXXX) §§ 25 bis 27": "508d2340196b1b26",
+     "§§ 25 bis 27": "508d2340196b1b26",
      "§ 28": "a180315e72907198"
     },
     "lastChange": null,
-    "source": "gii"
+    "source": "neuris"
    },
    {
     "id": "grstg_1973",
@@ -552,13 +546,12 @@
     "url": "https://www.gesetze-im-internet.de/grstg_1973/",
     "topic": "Steuern",
     "scopeLabel": "gesamt",
-    "stand": "Zuletzt geändert durch Art. 32 G v. 2.12.2024 I Nr. 387",
+    "stand": "Fassung vom 02.12.2024 (Rechtsinformationsportal des Bundes)",
     "hinweise": [],
     "norms": {
-     "Inhaltsübersicht": "0e1d5ca890746116",
      "§ 1": "d25d9e355553c0e0",
-     "§ 2": "5f495148d97ee16e",
-     "§ 3": "44347ee4fdfc16b6",
+     "§ 2": "8d2896f385adbf2f",
+     "§ 3": "b3cce52b952baf64",
      "§ 4": "5dfd13c578688c2c",
      "§ 5": "3e24b5d0b58ddfa0",
      "§ 6": "7fe979120012f31c",
@@ -568,23 +561,23 @@
      "§ 10": "e50e84487a9eae9b",
      "§ 11": "9c318569149cf0f5",
      "§ 12": "4c01bf7b32c2615b",
-     "§ 13": "2bee46b37d7c52cf",
+     "§ 13": "98ae6634ae80aff9",
      "§ 14": "4811aea6c4f3536b",
-     "§ 15": "28dd62f27a9842f5",
-     "§ 16": "09e15e29f9627082",
-     "§ 17": "1cf5a6b34b5b32d8",
-     "§ 18": "5ed4883b84f6f1c3",
-     "§ 19": "47d7788ee6596dd6",
-     "§ 20": "cc693bf689969125",
+     "§ 15": "19974b047dc444c0",
+     "§ 16": "92cdf98524c294fb",
+     "§ 17": "3892f73ea9a2dde2",
+     "§ 18": "d4397b8b8d301e28",
+     "§ 19": "db80a7f9975c42a1",
+     "§ 20": "3e535bf2540c162c",
      "§ 21": "ae0d08a3660bf17e",
      "§ 22": "2639a0528e2556d1",
      "§ 23": "6fbca6fb26a490ab",
      "§ 24": "94307a333e3c3c20",
-     "§ 25": "72ac7c7b2268fe53",
+     "§ 25": "5f6a41ee9105bd58",
      "§ 26": "e6841cc2802f4746",
-     "§ 27": "650369c830ee3ff5",
-     "§ 28": "a819e10c8be05e8f",
-     "§ 29": "83bec5e16bac590c",
+     "§ 27": "467d3d6d07e5a92f",
+     "§ 28": "2d638f5608736e07",
+     "§ 29": "5df4ca9d8fe6b222",
      "§ 30": "7472e8380f5b6e65",
      "§ 31": "5a3e5e3ec65be322",
      "§ 32": "b34a8ed510536b4c",
@@ -596,7 +589,7 @@
      "§ 38": "234a7271a2c001f1"
     },
     "lastChange": null,
-    "source": "gii"
+    "source": "neuris"
    },
    {
     "id": "ustg_1980",
@@ -605,16 +598,16 @@
     "url": "https://www.gesetze-im-internet.de/ustg_1980/",
     "topic": "Steuern",
     "scopeLabel": "§§ 4, 9, 14, 15",
-    "stand": "zuletzt geändert durch Art. 5 G v. 29.6.2026 I Nr. 197",
+    "stand": "Fassung vom 29.06.2026 (Rechtsinformationsportal des Bundes)",
     "hinweise": [],
     "norms": {
-     "§ 4": "0395816cd05a2693",
+     "§ 4": "06dae279c31d278a",
      "§ 9": "4e6962ced5205b22",
-     "§ 14": "76d17286ca22ca40",
-     "§ 15": "7b5c89f0bb60df60"
+     "§ 14": "fd961a7be9729420",
+     "§ 15": "870914f9a3976b6a"
     },
     "lastChange": null,
-    "source": "gii"
+    "source": "neuris"
    },
    {
     "id": "ao_1977",
@@ -657,7 +650,7 @@
     "url": "https://www.gesetze-im-internet.de/zvg/",
     "topic": "Bau/Zwangsversteigerung",
     "scopeLabel": "gesamt",
-    "stand": "Zuletzt geändert durch Art. 5 G v. 20.5.2026 I Nr. 152",
+    "stand": "Fassung vom 20.05.2026 (Rechtsinformationsportal des Bundes)",
     "hinweise": [],
     "norms": {
      "§ 1": "343c8a9dec5f34a9",
@@ -693,7 +686,7 @@
      "§ 30a": "0b5716a930103e4b",
      "§ 30b": "f1cf961d8d58ba32",
      "§ 30c": "55cdefc6710b32e0",
-     "§ 30d": "e08ae228e3316c57",
+     "§ 30d": "c4de87fb1aa1f5ca",
      "§ 30e": "a4acc265d5fd687f",
      "§ 30f": "c3a4b93e98c6be86",
      "§ 30g": "e42fe6d9d707840e",
@@ -893,7 +886,7 @@
      "§ 186": "a2a6f5767c4e1479"
     },
     "lastChange": null,
-    "source": "gii"
+    "source": "neuris"
    },
    {
     "id": "bvo_2",
@@ -902,12 +895,11 @@
     "url": "https://www.gesetze-im-internet.de/bvo_2/",
     "topic": "Betriebskosten/Energie",
     "scopeLabel": "gesamt",
-    "stand": "zuletzt geändert durch Art. 78 Abs. 2 G v. 23.11.2007 I 2614",
+    "stand": "Fassung vom 23.11.2007 (Rechtsinformationsportal des Bundes)",
     "hinweise": [],
     "norms": {
-     "Inhaltsübersicht": "2fdb66b76457ec16",
      "§ 1": "c02976ddb94375bf",
-     "(XXXX) §§ 1a bis 1d": "508d2340196b1b26",
+     "§§ 1a bis 1d": "508d2340196b1b26",
      "§ 2": "5f0c120fa06c17c0",
      "§ 3": "37c4fadd59b8cff4",
      "§ 4": "8639dc0d081b2eb3",
@@ -939,7 +931,7 @@
      "§ 25": "222d89a4c1c52703",
      "§ 26": "5ce2917a6b047aa9",
      "§ 27": "2d01f6e29cf7d751",
-     "§ 28": "22d422c55e22af97",
+     "§ 28": "9017369df43e7947",
      "§ 29": "3aa5c824b64b7663",
      "§ 30": "316e55a3b50e00ae",
      "§ 31": "07772b78b6af713a",
@@ -967,13 +959,10 @@
      "§ 48": "cfc4dd86749d73f7",
      "§ 48a": "9b546de0267176b1",
      "§ 49": "d34c2de047552fd8",
-     "§ 50": "a180315e72907198",
-     "Anlage 1": "3d5f060dfe3f3387",
-     "Anlage 2": "28ef207f4d79ea90",
-     "Anlage 3": "cfc4dd86749d73f7"
+     "§ 50": "a180315e72907198"
     },
     "lastChange": null,
-    "source": "gii"
+    "source": "neuris"
    },
    {
     "id": "woflv",
@@ -982,7 +971,7 @@
     "url": "https://www.gesetze-im-internet.de/woflv/",
     "topic": "Mietrecht",
     "scopeLabel": "gesamt",
-    "stand": null,
+    "stand": "Fassung vom 25.11.2003 (Rechtsinformationsportal des Bundes)",
     "hinweise": [],
     "norms": {
      "§ 1": "6ffd14ae052b57b9",
@@ -992,7 +981,7 @@
      "§ 5": "7df215f2503cb461"
     },
     "lastChange": null,
-    "source": "gii"
+    "source": "neuris"
    },
    {
     "id": "wistrg_1954",
@@ -1001,13 +990,13 @@
     "url": "https://www.gesetze-im-internet.de/wistrg_1954/",
     "topic": "Mietrecht",
     "scopeLabel": "§ 5 (Mietpreisüberhöhung)",
-    "stand": "zuletzt geändert durch Art. 2 G v. 19.10.2026 I Nr. 314",
+    "stand": "Fassung vom 10.08.2021 (Rechtsinformationsportal des Bundes)",
     "hinweise": [],
     "norms": {
      "§ 5": "701926c67df84ee2"
     },
     "lastChange": null,
-    "source": "gii"
+    "source": "neuris"
    },
    {
     "id": "vvg_2008",
