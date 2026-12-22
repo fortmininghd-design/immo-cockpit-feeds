@@ -1,8 +1,8 @@
 {
  "packId": "law_watch",
  "schemaVersion": 1,
- "version": "2026-12-19-bae811",
- "publishedAt": "2026-12-19",
+ "version": "2026-12-22-fae9c5",
+ "publishedAt": "2026-12-22",
  "requiresReview": true,
  "sources": [
   {
@@ -18,7 +18,7 @@
    "url": "https://www.bundesfinanzministerium.de/SiteGlobals/Functions/RSSFeed/DE/Steuern/RSSSteuern.xml"
   }
  ],
- "sha256": "bae811eb55cf400f5e587f9d22a1e29a6ad28ebab52debefe695c1b2e07801c0",
+ "sha256": "fae9c585f99cd39bf74168553d1528ddd445babf29ccb155d115885c7e3a5332",
  "data": {
   "laws": [
    {
@@ -1015,6 +1015,12 @@
    }
   ],
   "gazette": [
+   {
+    "title": "Jahressteuergesetz 2026",
+    "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/408",
+    "date": "2026-12-22",
+    "ref": "BGBl. 2026 I Nr. 408 vom 22.12.2026"
+   },
    {
     "title": "Verordnung über den elektronischen Austausch zwischen Notaren und Finanzämtern im Bereich der Grunderwerbsteuer",
     "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/281",
