@@ -1,11 +1,20 @@
 [
  {
   "packId": "law_watch",
-  "from": "2026-12-22-fae9c5",
-  "to": "2026-12-23-27af99",
-  "summary": "Gesetz zur Vereinfachung und Fortentwicklung des Wohngeldgesetzes\nBGBl. 2026 I Nr. 423 vom 23.12.2026\nIm Cockpit: Recht → Gesetzes-Wächter.",
-  "priority": 3,
-  "title": "Neu im Bundesgesetzblatt",
-  "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/423"
+  "from": "2026-12-23-27af99",
+  "to": "2026-12-23-0b5393",
+  "summary": "Änderung durch Art. 1 G v. 21.12.2026 I Nr. 408 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet\nÄnderung durch Art. 2 G v. 21.12.2026 I Nr. 408 mWv 1.1.2026 noch nicht berücksichtigt\nÄnderung durch Art. 3 G v. 21.12.2026 I Nr. 408 mWv 23.12.2026 noch nicht berücksichtigt\nÄnderung durch Art. 4 G v. 21.12.2026 I Nr. 408 mWv 1.1.2027 noch nicht berücksichtigt\nÄnderung durch Art. 5 G v. 21.12.2026 I Nr. 408 mWv 1.1.2029 noch nicht berücksichtigt\nMittelbare Änderung durch Art. 32 G v. 21.12.2026 I Nr. 408 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet\nÄnderung durch Art. 8 G v. 21.12.2026 I Nr. 412 mWv 1.1.2027 noch nicht berücksichtigt\n(verkündet, im Gesetzestext noch nicht eingearbeitet)",
+  "priority": 2,
+  "title": "EStG: Änderung angekündigt",
+  "url": "https://www.gesetze-im-internet.de/estg/"
+ },
+ {
+  "packId": "law_watch",
+  "from": "2026-12-23-27af99",
+  "to": "2026-12-23-0b5393",
+  "summary": "Änderung durch Art. 20 G v. 21.12.2026 I Nr. 408 mWv 23.12.2026 noch nicht berücksichtigt\nÄnderung durch Art. 21 G v. 21.12.2026 I Nr. 408 mWv 1.1.2027 noch nicht berücksichtigt\nÄnderung durch Art. 1 G v. 21.12.2026 I Nr. 412 mWv 1.1.2027 noch nicht berücksichtigt\nÄnderung durch Art. 2 G v. 21.12.2026 I Nr. 412 mWv 1.1.2027 noch nicht berücksichtigt\nÄnderung durch Art. 3 G v. 21.12.2026 I Nr. 412 mWv 1.1.2028 noch nicht berücksichtigt\nÄnderung durch Art. 4 G v. 21.12.2026 I Nr. 412 mWv 1.1.2029 noch nicht berücksichtigt\n(verkündet, im Gesetzestext noch nicht eingearbeitet)",
+  "priority": 2,
+  "title": "AO: Änderung angekündigt",
+  "url": "https://www.gesetze-im-internet.de/ao_1977/"
  }
 ]
