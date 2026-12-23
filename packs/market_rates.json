@@ -1,8 +1,8 @@
 {
  "packId": "market_rates",
  "schemaVersion": 1,
- "version": "2026-09-16_2026-10",
- "publishedAt": "2026-12-03",
+ "version": "2026-12-23_2026-10",
+ "publishedAt": "2026-12-23",
  "requiresReview": false,
  "sources": [
   {
@@ -18,7 +18,7 @@
    "url": "https://www.interhyp.de/ratgeber/was-muss-ich-wissen/zinsen/zins-charts/"
   }
  ],
- "sha256": "351140cf81facca0380f6cf6b38e92a9395e9b3549f15cdf561a167ad78cfe22",
+ "sha256": "c9265dd6f3cfcba92770c15664a57dd9df296d1246c883b264c638c76e3e6067",
  "data": {
   "mortgage10y": {
    "value": 0.043,
@@ -43,15 +43,15 @@
    "note": "80-%-Finanzierung, 10 J., Durchschnitt effektiv"
   },
   "ecbDepositRate": {
-   "value": 0.025,
+   "value": 0.0275,
    "source": {
     "name": "EZB Data Portal – Einlagefazilität (FM.D.U2.EUR.4F.KR.DFR.LEV)",
     "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.D.U2.EUR.4F.KR.DFR.LEV",
-    "retrievedAt": "2026-09-16"
+    "retrievedAt": "2026-12-23"
    },
-   "validFrom": "2026-09-16",
+   "validFrom": "2026-12-23",
    "confidence": 1,
-   "note": "amtlich; gilt seit 2026-09-16"
+   "note": "amtlich; gilt seit 2026-12-23"
   },
   "defaultRateAt90": 0.044,
   "mortgageAvg5to10": {
