@@ -1,8 +1,8 @@
 {
  "packId": "law_watch",
  "schemaVersion": 1,
- "version": "2026-12-22-fae9c5",
- "publishedAt": "2026-12-22",
+ "version": "2026-12-23-27af99",
+ "publishedAt": "2026-12-23",
  "requiresReview": true,
  "sources": [
   {
@@ -18,7 +18,7 @@
    "url": "https://www.bundesfinanzministerium.de/SiteGlobals/Functions/RSSFeed/DE/Steuern/RSSSteuern.xml"
   }
  ],
- "sha256": "fae9c585f99cd39bf74168553d1528ddd445babf29ccb155d115885c7e3a5332",
+ "sha256": "27af9905a98dbd9216c95c17aa6e1b6a314a6166df77cf15fb254d16645a7ccb",
  "data": {
   "laws": [
    {
@@ -1015,6 +1015,12 @@
    }
   ],
   "gazette": [
+   {
+    "title": "Gesetz zur Vereinfachung und Fortentwicklung des Wohngeldgesetzes",
+    "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/423",
+    "date": "2026-12-23",
+    "ref": "BGBl. 2026 I Nr. 423 vom 23.12.2026"
+   },
    {
     "title": "Jahressteuergesetz 2026",
     "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/408",

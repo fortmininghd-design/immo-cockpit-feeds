@@ -1,9 +1,11 @@
 [
  {
-  "packId": "market_rates",
-  "from": "2026-09-16_2026-10",
-  "to": "2026-12-23_2026-10",
-  "summary": "EZB-Einlagesatz 2,50 % → 2,75 %",
-  "priority": 4
+  "packId": "law_watch",
+  "from": "2026-12-22-fae9c5",
+  "to": "2026-12-23-27af99",
+  "summary": "Gesetz zur Vereinfachung und Fortentwicklung des Wohngeldgesetzes\nBGBl. 2026 I Nr. 423 vom 23.12.2026\nIm Cockpit: Recht → Gesetzes-Wächter.",
+  "priority": 3,
+  "title": "Neu im Bundesgesetzblatt",
+  "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/423"
  }
 ]
