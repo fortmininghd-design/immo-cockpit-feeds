@@ -1,6 +1,9 @@
 {
+ "Gesetz UStG": {
+  "first": "2026-12-29"
+ },
  "BMF-Feed: HTTP 503": {
   "first": "2026-12-07",
-  "reported": "2026-12-22"
+  "reported": "2026-12-29"
  }
 }
