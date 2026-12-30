@@ -29,8 +29,8 @@
    "lastModified": "Sun, 30 Nov 2025 20:55:02 GMT"
   },
   "estg": {
-   "etag": "\"499a0-6633f31c6e80a\"",
-   "lastModified": "Tue, 22 Dec 2026 20:55:29 GMT"
+   "etag": "\"4a090-663cc02460c4d\"",
+   "lastModified": "Tue, 29 Dec 2026 20:55:22 GMT"
   },
   "estdv_1955": {
    "etag": "\"6be4-6512818c9077c\"",
@@ -45,12 +45,12 @@
    "lastModified": "Mon, 09 Nov 2026 20:55:17 GMT"
   },
   "ustg_1980": {
-   "etag": "\"18741-6633f333d6d82\"",
-   "lastModified": "Tue, 22 Dec 2026 20:55:54 GMT"
+   "etag": "\"18739-663cc04c08661\"",
+   "lastModified": "Tue, 29 Dec 2026 20:56:04 GMT"
   },
   "ao_1977": {
-   "etag": "\"332dd-6633f31760862\"",
-   "lastModified": "Tue, 22 Dec 2026 20:55:24 GMT"
+   "etag": "\"33933-663cc0195d5c3\"",
+   "lastModified": "Tue, 29 Dec 2026 20:55:11 GMT"
   },
   "bbaug": {
    "etag": "\"2335d-65cb8ad2beea2\"",
@@ -79,6 +79,14 @@
  },
  "seen": {
   "gazette": [
+   "https://www.recht.bund.de/eli/bund/bgbl-1/2026/438a",
+   "https://www.recht.bund.de/eli/bund/bgbl-1/2026/438",
+   "https://www.recht.bund.de/eli/bund/bgbl-1/2026/437",
+   "https://www.recht.bund.de/eli/bund/bgbl-1/2026/436",
+   "https://www.recht.bund.de/eli/bund/bgbl-2/2026/316",
+   "https://www.recht.bund.de/eli/bund/bgbl-2/2026/315",
+   "https://www.recht.bund.de/eli/bund/bgbl-2/2026/314",
+   "https://www.recht.bund.de/eli/bund/bgbl-2/2026/313",
    "https://www.recht.bund.de/eli/bund/bgbl-1/2026/435",
    "https://www.recht.bund.de/eli/bund/bgbl-1/2026/434",
    "https://www.recht.bund.de/eli/bund/bgbl-1/2026/433",
@@ -670,13 +678,7 @@
    "https://www.recht.bund.de/eli/bund/bgbl-2/2026/60",
    "https://www.recht.bund.de/eli/bund/bgbl-1/2026/107",
    "https://www.recht.bund.de/eli/bund/bgbl-1/2026/106",
-   "https://www.recht.bund.de/eli/bund/bgbl-1/2026/105",
-   "https://www.recht.bund.de/eli/bund/bgbl-1/2026/104",
-   "https://www.recht.bund.de/eli/bund/bgbl-1/2026/103",
-   "https://www.recht.bund.de/eli/bund/bgbl-1/2026/102",
-   "https://www.recht.bund.de/eli/bund/bgbl-1/2026/101",
-   "https://www.recht.bund.de/eli/bund/bgbl-1/2026/100",
-   "https://www.recht.bund.de/eli/bund/bgbl-1/2026/99"
+   "https://www.recht.bund.de/eli/bund/bgbl-1/2026/105"
   ],
   "bmf": [
    "https://www.bundesfinanzministerium.de/Content/DE/Standardartikel/Themen/Steuern/Weitere_Steuerthemen/2026-12-04-aenderung-hilfsmittelerlass-2027.html",
