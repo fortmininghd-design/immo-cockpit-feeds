@@ -1,8 +1,8 @@
 {
  "packId": "law_watch",
  "schemaVersion": 1,
- "version": "2026-12-30-75b253",
- "publishedAt": "2026-12-30",
+ "version": "2027-01-01-5d8a0a",
+ "publishedAt": "2027-01-01",
  "requiresReview": true,
  "sources": [
   {
@@ -18,7 +18,7 @@
    "url": "https://www.bundesfinanzministerium.de/SiteGlobals/Functions/RSSFeed/DE/Steuern/RSSSteuern.xml"
   }
  ],
- "sha256": "75b253e24122a03535928546f70e4b6d0703ae6daf01af6148fed911d37e8b12",
+ "sha256": "5d8a0a40f6fdac04e261a551e20d2b29513513a25351392d58501fbe37649936",
  "data": {
   "laws": [
    {
@@ -1021,7 +1021,7 @@
     "url": "https://www.gesetze-im-internet.de/wistrg_1954/",
     "topic": "Mietrecht",
     "scopeLabel": "§ 5 (Mietpreisüberhöhung)",
-    "stand": "Fassung vom 10.08.2021 (Rechtsinformationsportal des Bundes)",
+    "stand": "Fassung vom 19.10.2026 (Rechtsinformationsportal des Bundes)",
     "hinweise": [],
     "norms": {
      "§ 5": "701926c67df84ee2"
