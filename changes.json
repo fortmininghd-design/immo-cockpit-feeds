@@ -1,1 +1,65 @@
-[]
+[
+ {
+  "packId": "law_watch",
+  "from": "2027-01-01-5d8a0a",
+  "to": "2027-01-02-0ab074",
+  "summary": "geändert: Inhaltsübersicht, § 3, § 7, § 11, § 14, § 15, § 18, § 20, § 21, § 22, § 23, § 24, § 25, § 26, § 27, § 28, § 29, § 31, § 32, § 35, § 36, § 37, § 38, § 40, § 41, § 43, § 60a, § 60b, § 60c, § 67, § 68, § 74, § 75, § 76, § 79, § 80, § 81, § 82, § 83, § 84, § 85, § 86, § 87, § 90, § 96, § 98, § 99, § 100, § 103, § 106, § 108, § 112, § 113, § 114, Anlage 1, Anlage 2, Anlage 3, Anlage 4, Anlage 5, Anlage 6, Anlage 7, Anlage 9, Anlage 10, Anlage 11\nZuletzt geändert durch Art. 4 G v. 23.7.2026 I Nr. 226\nIm Cockpit: Recht → Gesetzes-Wächter (Review). Rechen-Parameter prüfen.",
+  "priority": 4,
+  "title": "Gesetzesänderung GEG",
+  "url": "https://www.gesetze-im-internet.de/geg/"
+ },
+ {
+  "packId": "law_watch",
+  "from": "2027-01-01-5d8a0a",
+  "to": "2027-01-02-0ab074",
+  "summary": "geändert: § 35c\nzuletzt geändert durch Art. 3 G v. 8.12.2026 I Nr. 371\nIm Cockpit: Recht → Gesetzes-Wächter (Review). Rechen-Parameter prüfen.",
+  "priority": 4,
+  "title": "Gesetzesänderung EStG",
+  "url": "https://www.gesetze-im-internet.de/estg/"
+ },
+ {
+  "packId": "law_watch",
+  "from": "2027-01-01-5d8a0a",
+  "to": "2027-01-02-0ab074",
+  "summary": "Änderung durch Art. 4 G v. 21.12.2026 I Nr. 408 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet\nÄnderung durch Art. 5 G v. 21.12.2026 I Nr. 408 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet\n(verkündet, im Gesetzestext noch nicht eingearbeitet)",
+  "priority": 2,
+  "title": "EStG: Änderung angekündigt",
+  "url": "https://www.gesetze-im-internet.de/estg/"
+ },
+ {
+  "packId": "law_watch",
+  "from": "2027-01-01-5d8a0a",
+  "to": "2027-01-02-0ab074",
+  "summary": "geändert: § 4\nzuletzt geändert durch Art. 5 G v. 29.6.2026 I Nr. 197\nIm Cockpit: Recht → Gesetzes-Wächter (Review). Rechen-Parameter prüfen.",
+  "priority": 4,
+  "title": "Gesetzesänderung UStG",
+  "url": "https://www.gesetze-im-internet.de/ustg_1980/"
+ },
+ {
+  "packId": "law_watch",
+  "from": "2027-01-01-5d8a0a",
+  "to": "2027-01-02-0ab074",
+  "summary": "Änderung durch Art. 14 G v. 21.12.2026 I Nr. 408 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet\nÄnderung durch Art. 15 G v. 21.12.2026 I Nr. 408 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet\n(verkündet, im Gesetzestext noch nicht eingearbeitet)",
+  "priority": 2,
+  "title": "UStG: Änderung angekündigt",
+  "url": "https://www.gesetze-im-internet.de/ustg_1980/"
+ },
+ {
+  "packId": "law_watch",
+  "from": "2027-01-01-5d8a0a",
+  "to": "2027-01-02-0ab074",
+  "summary": "geändert: § 22, § 172, § 201a\nzuletzt geändert durch Art. 8 Abs. 2 G v. 23.7.2026 I Nr. 226\nIm Cockpit: Recht → Gesetzes-Wächter (Review). Rechen-Parameter prüfen.",
+  "priority": 4,
+  "title": "Gesetzesänderung BauGB",
+  "url": "https://www.gesetze-im-internet.de/bbaug/"
+ },
+ {
+  "packId": "law_watch",
+  "from": "2027-01-01-5d8a0a",
+  "to": "2027-01-02-0ab074",
+  "summary": "Änderung durch Art. 1 G v. 21.12.2026 I Nr. 436 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet\nÄnderung durch Art. 2 G v. 21.12.2026 I Nr. 436 mWv 30.6.2027 u. 1.7.2027 noch nicht berücksichtigt\n(verkündet, im Gesetzestext noch nicht eingearbeitet)",
+  "priority": 2,
+  "title": "BauGB: Änderung angekündigt",
+  "url": "https://www.gesetze-im-internet.de/bbaug/"
+ }
+]

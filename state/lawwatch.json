@@ -1,8 +1,8 @@
 {
  "http": {
   "bgb": {
-   "etag": "\"72a8f-6633f30e3e92b\"",
-   "lastModified": "Tue, 22 Dec 2026 20:55:14 GMT"
+   "etag": "\"72ab1-663f44f8ccedc\"",
+   "lastModified": "Thu, 31 Dec 2026 21:00:18 GMT"
   },
   "woeigg": {
    "etag": "\"3efc-65128143e868f\"",
@@ -21,16 +21,16 @@
    "lastModified": "Thu, 19 Nov 2026 20:55:27 GMT"
   },
   "geg": {
-   "etag": "\"12cd8-65c90835198df\"",
-   "lastModified": "Mon, 28 Sep 2026 20:00:08 GMT"
+   "etag": "\"12629-663f456cfecff\"",
+   "lastModified": "Thu, 31 Dec 2026 21:02:19 GMT"
   },
   "messev": {
    "etag": "\"24a92-644d6139201f4\"",
    "lastModified": "Sun, 30 Nov 2025 20:55:02 GMT"
   },
   "estg": {
-   "etag": "\"4a090-663cc02460c4d\"",
-   "lastModified": "Tue, 29 Dec 2026 20:55:22 GMT"
+   "etag": "\"4a918-663f451b2fe3d\"",
+   "lastModified": "Thu, 31 Dec 2026 21:00:54 GMT"
   },
   "estdv_1955": {
    "etag": "\"6be4-6512818c9077c\"",
@@ -45,16 +45,16 @@
    "lastModified": "Mon, 09 Nov 2026 20:55:17 GMT"
   },
   "ustg_1980": {
-   "etag": "\"18739-663cc04c08661\"",
-   "lastModified": "Tue, 29 Dec 2026 20:56:04 GMT"
+   "etag": "\"188df-663f45575d8f7\"",
+   "lastModified": "Thu, 31 Dec 2026 21:01:57 GMT"
   },
   "ao_1977": {
-   "etag": "\"33933-663cc0195d5c3\"",
-   "lastModified": "Tue, 29 Dec 2026 20:55:11 GMT"
+   "etag": "\"33834-663f451051977\"",
+   "lastModified": "Thu, 31 Dec 2026 21:00:42 GMT"
   },
   "bbaug": {
-   "etag": "\"2335d-65cb8ad2beea2\"",
-   "lastModified": "Wed, 30 Sep 2026 19:55:09 GMT"
+   "etag": "\"253a8-663f450052c27\"",
+   "lastModified": "Thu, 31 Dec 2026 21:00:25 GMT"
   },
   "zvg": {
    "etag": "\"980c-65d599b93a893\"",
@@ -69,12 +69,12 @@
    "lastModified": "Fri, 05 Apr 2013 11:23:15 GMT"
   },
   "wistrg_1954": {
-   "etag": "\"14e3-65e733d4d1872\"",
-   "lastModified": "Thu, 22 Oct 2026 19:55:02 GMT"
+   "etag": "\"14eb-663f44efd9daa\"",
+   "lastModified": "Thu, 31 Dec 2026 21:00:08 GMT"
   },
   "vvg_2008": {
-   "etag": "\"132da-660a759090121\"",
-   "lastModified": "Thu, 19 Nov 2026 20:55:29 GMT"
+   "etag": "\"1339a-663f458d303c5\"",
+   "lastModified": "Thu, 31 Dec 2026 21:02:53 GMT"
   }
  },
  "seen": {
